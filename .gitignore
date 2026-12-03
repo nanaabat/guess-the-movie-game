@@ -1,0 +1,12 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Build output
+out/
+build/
+.gradle/
+*.class
+
+# OS
+.DS_Store
